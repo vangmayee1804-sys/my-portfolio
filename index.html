@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+line-height:1.6;
+}
+
+/* Navbar */
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 10%;
+background:#020617;
+position:sticky;
+top:0;
+}
+
+nav h2{
+color:#38bdf8;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+}
+
+/* Hero Section */
+
+.hero{
+text-align:center;
+padding:80px 20px;
+}
+
+.hero img{
+width:160px;
+height:160px;
+border-radius:50%;
+object-fit:cover;
+border:4px solid #38bdf8;
+}
+
+.hero h1{
+font-size:40px;
+margin-top:20px;
+}
+
+.hero p{
+color:#94a3b8;
+margin:10px 0;
+}
+
+/* Buttons */
+
+.btn{
+display:inline-block;
+margin:10px;
+padding:12px 20px;
+background:#38bdf8;
+color:black;
+text-decoration:none;
+border-radius:6px;
+font-weight:bold;
+}
+
+/* Sections */
+
+section{
+padding:60px 10%;
+}
+
+h2{
+margin-bottom:20px;
+color:#38bdf8;
+}
+
+/* Skills */
+
+.skills{
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+}
+
+.skill{
+background:#1e293b;
+padding:10px 15px;
+border-radius:6px;
+}
+
+/* Projects */
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.project{
+background:#1e293b;
+padding:20px;
+border-radius:8px;
+}
+
+.project a{
+color:#38bdf8;
+text-decoration:none;
+}
+
+/* Footer */
+
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+color:#94a3b8;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<h2>MyWebsite</h2>
+<div>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<div class="hero">
+
+<img src="profile.jpg" alt="profile">
+
+<h1>Vangmayee Date</h1>
+<p>Aspiring Developer | Web Enthusiast</p>
+
+<a class="btn" href="https://github.com/vangmayee1804-sys">GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/vangmayee-date-62888a3b7/">LinkedIn</a>
+
+</div>
+
+<section id="about">
+<h2>About Me</h2>
+<p>
+Hello! I am Vangmayee Date, a Computer Science and Engineering student with a strong interest in software development and modern technologies. I am passionate about building websites and continuously expanding my knowledge in the field of technology.
+
+I enjoy coding, solving complex problems, and transforming ideas into practical digital solutions. My interests include web development, learning new programming languages, and exploring emerging technologies that shape the future of software development.
+
+I am always eager to improve my skills by working on projects, experimenting with new tools, and staying updated with the latest trends in the tech industry. I believe in continuous learning and enjoy collaborating with others to create meaningful and impactful applications.
+
+My goal is to grow as a developer while contributing to innovative projects that make technology more useful and accessible for people.
+
+</p>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+
+<div class="skills">
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Python</div>
+</div>
+
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+<h3>Factify</h3>
+<p>This Project checks the digital footprint of a person and shows the mental health of the person if he/she is going through depression or is happy.</p>
+<a href="#">View Project</a>
+</div>
+
+<div class="project">
+<h3>Project 2</h3>
+<p>Short description of your project.</p>
+<a href="#">View Project</a>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+
+<p>Email: vangmayee1804@gmail.com</p>
+<p>Phone: +91 XXXXX XXXXX</p>
+
+</section>
+
+<footer>
+<p>© 2026 Vangmayee Date</p>
+</footer>
+
+</body>
+</html>
